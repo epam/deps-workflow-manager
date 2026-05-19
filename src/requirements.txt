@@ -30,7 +30,7 @@ googleapis-common-protos==1.70.0
 greenlet==3.2.3
 grpcio==1.73.1
 h11==0.16.0
-idna==3.10
+idna==3.15
 importlib_metadata==8.7.0
 isodate==0.7.2
 msal==1.32.3
